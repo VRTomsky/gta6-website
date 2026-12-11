@@ -1,7 +1,21 @@
 {
   "quelle": "https://www.rockstargames.com/newswire",
-  "aktualisiert": "2026-12-04T18:28:59.471Z",
+  "aktualisiert": "2026-12-11T20:21:02.824Z",
   "meldungen": [
+    {
+      "id": "178oa87k22o9k5",
+      "url": "https://www.rockstargames.com/newswire/article/178oa87k22o9k5/grand-theft-auto-vi-original-score-by-justice-out-now",
+      "datum": "2026-12-11T15:00",
+      "titel": {
+        "en": "Grand Theft Auto VI: Original Score by Justice Out Now",
+        "de": "Grand Theft Auto VI: Original Score by Justice Out Now"
+      },
+      "datumText": {
+        "en": "December 11, 2026",
+        "de": "11. Dezember 2026"
+      },
+      "bild": "https://media-rockstargames-com.akamaized.net/tina-uploads/posts/178oa87k22o9k5/1a2e7a3766844c14ad5619d33e3bb74963f55b9c.jpg"
+    },
     {
       "id": "759127o57o8148",
       "url": "https://www.rockstargames.com/newswire/article/759127o57o8148/shop-new-additions-to-the-grand-theft-auto-vi-collection-at-the-rockst",
@@ -155,20 +169,6 @@
         "de": "8. Oktober 2026"
       },
       "bild": "https://media-rockstargames-com.akamaized.net/tina-uploads/posts/759875393o5253/999a13ef806098304feeee0531ad81e817c3030b.jpg"
-    },
-    {
-      "id": "o3982oa93a23k4",
-      "url": "https://www.rockstargames.com/newswire/article/o3982oa93a23k4/the-music-of-grand-theft-auto-vi-in-game-radio-stations",
-      "datum": "2026-10-08T14:00",
-      "titel": {
-        "en": "The Music of Grand Theft Auto VI: In-Game Radio Stations",
-        "de": "Die Musik von Grand Theft Auto VI: In-Game-Radiosender"
-      },
-      "datumText": {
-        "en": "October 8, 2026",
-        "de": "8. Oktober 2026"
-      },
-      "bild": "https://media-rockstargames-com.akamaized.net/tina-uploads/posts/o3982oa93a23k4/365fb2f8af9e4263284a4dc2c6671e36a2480ba4.jpg"
     }
   ]
 }
